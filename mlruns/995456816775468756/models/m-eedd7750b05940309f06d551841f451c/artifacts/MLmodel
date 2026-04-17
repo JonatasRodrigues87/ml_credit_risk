@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/995456816775468756/models/m-eedd7750b05940309f06d551841f451c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 3.3.2
+model_id: m-eedd7750b05940309f06d551841f451c
+model_size_bytes: 303560
+model_uuid: m-eedd7750b05940309f06d551841f451c
+prompts: null
+run_id: 6c35c7b0940a4bfe82d3b9164de29eca
+utc_time_created: '2026-04-16 23:19:49.429158'

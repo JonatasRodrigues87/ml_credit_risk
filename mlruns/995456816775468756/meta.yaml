@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/995456816775468756
+creation_time: 1776381575603
+experiment_id: '995456816775468756'
+last_update_time: 1776381575603
+lifecycle_stage: active
+name: xgboost-modular

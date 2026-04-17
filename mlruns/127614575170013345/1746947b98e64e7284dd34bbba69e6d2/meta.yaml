@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/127614575170013345/1746947b98e64e7284dd34bbba69e6d2/artifacts
+end_time: 1776383907047
+entry_point_name: ''
+experiment_id: '127614575170013345'
+lifecycle_stage: active
+run_id: 1746947b98e64e7284dd34bbba69e6d2
+run_name: monitoring_2026-04-16 20:58:26.411306
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776383906922
+status: 3
+tags: []
+user_id: jsrod

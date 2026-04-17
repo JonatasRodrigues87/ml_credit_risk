@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/995456816775468756/6c35c7b0940a4bfe82d3b9164de29eca/artifacts
+end_time: 1776381593180
+entry_point_name: ''
+experiment_id: '995456816775468756'
+lifecycle_stage: active
+run_id: 6c35c7b0940a4bfe82d3b9164de29eca
+run_name: unruly-crab-429
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776381575987
+status: 3
+tags: []
+user_id: jsrod

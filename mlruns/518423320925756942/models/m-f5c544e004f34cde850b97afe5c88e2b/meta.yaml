@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/518423320925756942/models/m-f5c544e004f34cde850b97afe5c88e2b/artifacts
+creation_timestamp: 1776378960180
+experiment_id: '518423320925756942'
+last_updated_timestamp: 1776378962457
+model_id: m-f5c544e004f34cde850b97afe5c88e2b
+model_type: null
+name: model
+source_run_id: 3f36deb94a3e4f2a8b2ef9812c68e54f
+status: 2
+status_message: null

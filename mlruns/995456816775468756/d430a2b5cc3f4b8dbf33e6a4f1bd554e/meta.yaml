@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/jsrod/OneDrive/Documents/pd_operacionalizacao/aulasDataScience/operacionalizacao_modelos_mlops/ml_credit_risk/mlruns/995456816775468756/d430a2b5cc3f4b8dbf33e6a4f1bd554e/artifacts
+end_time: 1776381776379
+entry_point_name: ''
+experiment_id: '995456816775468756'
+lifecycle_stage: active
+run_id: d430a2b5cc3f4b8dbf33e6a4f1bd554e
+run_name: stately-lamb-562
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776381758966
+status: 3
+tags: []
+user_id: jsrod
